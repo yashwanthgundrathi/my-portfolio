@@ -61,7 +61,7 @@ HTML | CSS | JavaScript
 ## Connect With Me
 
 - **GitHub:** https://github.com/yashwanthgundrathi/my-portfolio.git
-- **LinkedIn:** yashwanthgundrathi
+- **LinkedIn:** linkedin.com/in/yashwanth-gundrathi-261366331
 - **Email:** yashwanthgundrathi@gmail.com
 
 ---
